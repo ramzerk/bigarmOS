@@ -1,0 +1,17 @@
+/target/
+
+# Build artifacts and generated metadata
+*.elf
+*.bin
+*.map
+*.rmeta
+
+# Rust and editor files
+**/*.rs.bk
+.DS_Store
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]

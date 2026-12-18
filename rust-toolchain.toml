@@ -1,0 +1,4 @@
+[toolchain]
+channel = "nightly-2026-08-04"
+components = ["rustfmt", "clippy", "rust-src"] # Add "miri" after implementing unit tests
+profile = "minimal"
